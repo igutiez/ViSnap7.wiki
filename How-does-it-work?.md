@@ -1,5 +1,3 @@
-# How does it work?
-
 The first thing to be clear about is how the Framework works.
 
 When the program starts, all controls of type ViSnap7 contained in _Control_List.PlcControlTypes_ are searched.
