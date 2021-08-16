@@ -27,7 +27,7 @@ Every time the number of open forms changes, this process is repeated as the num
 
 This background work is done with the _BackgroundTasks.AccomodatePlcData_ method
 
-Once in each cycle, the _UpdateControl _method of each control is executed.
+Once in each cycle, the _UpdateControl_ method of each control is executed.
 
 In this method, the information of the control is read, and if it were the case, the writing tasks are executed in the PLC.
 
