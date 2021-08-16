@@ -9,17 +9,13 @@ Knowing the type of memory area and the bytes they occupy, each client (dependin
 For example, let's imagine 4 controls (of any type, which is irrelevant) in such a way that they occupy the following areas:
 
 - DB10, DBW20
-
 - DB10, DBD34
-
 - MD500
-
 - MW510
 
 With this information the following memory areas are read:
 
 - In DB10, from byte 20 to byte 37, both included
-
 - From MB500 to MB511
 
 So we have 4 controls but 2 readings will take place.
