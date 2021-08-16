@@ -23,3 +23,11 @@ So we have 4 controls but 2 readings will take place.
 There will be areas of memory that will be read unnecessarily (eg MB504 to MB509), but it is more efficient to read more while not making more read calls.
 
 Every time the number of open forms changes, this process is repeated as the number of active controls of type ViSnap7 can change.
+
+
+This background work is done with the BackgroundTasks.AccomodatePlcData () method
+
+Once in each cycle, the UpdateControl () method of each control is executed.
+
+In this method, the information of the control is read, and if it were the case, the writing tasks are executed in the PLC.
+
